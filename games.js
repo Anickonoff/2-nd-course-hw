@@ -158,7 +158,7 @@ let game2 = () => {
       break;
     case 3: //деление
       a = Math.floor(Math.random() * 100);
-      b = Math.floor(Math.random() * 10);
+      b = Math.floor(Math.random() * 9) + 1;
       secretNumber = (Math.round((a / b) * 100) / 100).toFixed(2);
       taskText =
         '<p class="play__text">Сколько будет ' +
